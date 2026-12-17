@@ -43,7 +43,7 @@ void loop() {
 
 ## Project Demonstration
 
-[▶ Watch LED Blinking Working Video]([Video/LED_Blinking_Demo.mp4](https://drive.google.com/file/d/1g3--_cTovGBmb7Djl0YLzUyXrLSTtivH/view?usp=sharing))
+[▶ Watch LED Blinking Working Video](https://drive.google.com/file/d/1g3--_cTovGBmb7Djl0YLzUyXrLSTtivH/view?usp=drive_link)
 
 ## Applications
 - Learning basic microcontroller programming
